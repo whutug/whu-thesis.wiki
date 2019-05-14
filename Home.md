@@ -3,3 +3,4 @@
 * [Overleaf 在线编辑](https://github.com/mtobeiyf/whu-thesis/wiki/Overleaf-%E5%9C%A8%E7%BA%BF%E7%BC%96%E8%BE%91)
 * [本地安装与编译](https://github.com/mtobeiyf/whu-thesis/wiki/%E6%9C%AC%E5%9C%B0%E5%AE%89%E8%A3%85%E4%B8%8E%E7%BC%96%E8%AF%91)
 * [详细使用](https://github.com/mtobeiyf/whu-thesis/wiki/%E8%AF%A6%E7%BB%86%E4%BD%BF%E7%94%A8)
+* [常见问题](https://github.com/mtobeiyf/whu-thesis/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
