@@ -18,7 +18,7 @@
   <img src="https://user-images.githubusercontent.com/5097752/55881413-2fd28c00-5bd5-11e9-8034-57dfacccdd0c.png" width="">
 </p>
 
-3. 上传刚刚下载的`whu-thesis-master.zip`文件；
+3. 上传刚刚下载的`whu-thesis-master.zip`文件与中易宋体、中易黑体字体文件（simsun.ttc、simhei.ttf）；
 
 4. 点击左上角的“菜单”按钮，更改编译器为`XeLaTeX`或`LuaLaTeX`；
 
