@@ -20,7 +20,7 @@
 
 3. 上传刚刚下载的`whu-thesis-master.zip`文件；
 
-4. 点击左上角的“菜单”按钮，更改编译器为`XeLaTeX`；
+4. 点击左上角的“菜单”按钮，更改编译器为`XeLaTeX`或`LuaLaTeX`；
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/5097752/55881783-e898cb00-5bd5-11e9-946e-0c9b4eabef2b.png" width="">
